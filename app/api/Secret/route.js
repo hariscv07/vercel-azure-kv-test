@@ -10,7 +10,7 @@ export async function GET() {
       credential
     );
 
-    const secret = await client.getSecret("SAMPLE_SECRET");
+    const secret = await client.getSecret("environment-name");
 
     return new Response(
       JSON.stringify({ value: secret.value }),
